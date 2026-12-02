@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/resources/";
           },
-        },{id: "post-in-context-learning-learning-at-inference-time",
+        },{id: "post-scale-wavelets-and-the-curse-of-dimensionality",
+        
+          title: "Scale, Wavelets, and the Curse of Dimensionality",
+        
+        description: "Notes on Stéphane Mallat&#39;s Milner Award Lecture, and why separating data by scale might be the key to understanding deep networks.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/wavelets/";
+          
+        },
+      },{id: "post-in-context-learning-learning-at-inference-time",
         
           title: "In-Context Learning: Learning at Inference Time",
         
