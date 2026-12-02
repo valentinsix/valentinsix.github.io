@@ -23,7 +23,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Salvete!<sup>&ast;</sup>
+Salvete!<sup>\*</sup>
 
 My name is Valentin, and I work on Machine Learning (ML).
 
