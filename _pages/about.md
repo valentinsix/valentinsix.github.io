@@ -37,6 +37,6 @@ Previously, I was a research intern in the [Empirical Inference Lab](https://is.
 
 Feynman wrote: "what I cannot create, I do not understand." I believe modern ML is, perhaps, a rather fascinating counterexample to the converse.
 
-Of course, we don't really design these models so much as grow them. But the result is systems that keep getting more capable and that play a growing role in our daily lives. Yet some fundamental (and surprinsingly simple) questions about them remain open. For now, our ability to build has outpaced our ability to explain. And I believe that makes it one of the most exciting times to be doing science.
+Of course, we don't really design these models so much as grow them. But the result is systems that keep getting more capable and that play a growing role in our daily lives. Yet some fundamental (and surprisingly simple) questions about them remain open. For now, our ability to build has outpaced our ability to explain. And I believe that makes it one of the most exciting times to be doing science.
 
 Always happy to talk research, AI, or the meaning of life. Feel free to reach out :)
