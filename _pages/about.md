@@ -23,16 +23,20 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi there ! 👋🏼
+Salvete!<sup>*</sup>
 
-My name is Valentin and I do research in Machine Learning.
+My name is Valentin, and I work on Machine Learning (ML).
 
-I am currently a PhD student in Computer Science at the [University of Virginia](https://www.virginia.edu/), advised by Prof. [Hadi Daneshmand](https://hadidaneshmand.github.io/dhadi.html).
+Feynman wrote: "what I cannot create, I do not understand." I believe modern ML may be, perhaps, a rather spectacular counterexample to the converse.
 
-My research interests lie in the theoretical foundations of machine learning, with an emphasis on the interpretability and reliability of generative models. We try to understand their inner mechanisms, both during training and inference, using tools from probability theory, applied mathematics, and mathematical physics.
+I am mostly interested in the theoretical foundations of ML, with an emphasis on the interpretability and generalization of generative models. We try to understand their inner mechanisms, both during training and inference, using tools from probability theory, applied mathematics, and mathematical physics.
+
+I am currently a PhD student in Computer Science at the [University of Virginia](https://www.virginia.edu/), where I have the chance of being advised by Prof. [Hadi Daneshmand](https://hadidaneshmand.github.io/dhadi.html).
 
 Previously, I was a research intern in the [Empirical Inference Lab](https://is.mpg.de/ei) at the [Max Planck Institute for Intelligent Systems](https://is.mpg.de/en) with Prof. [Bernhard Schölkopf](https://scholar.google.com/citations?user=DZ-fHPgAAAAJ&hl=en) and [Lancelot Da Costa](https://www.lancelotdacosta.com/).
 
 I earned a Master's degree in Computer Science from [Georgia Tech](https://www.gatech.edu/), as well as a Bachelor's degree from [Télécom SudParis](https://www.telecom-sudparis.eu/), where I studied Mathematics and Physics.
 
-Feel free to reach out!
+Feel free to reach out :) (especially if you disagree with one of the blog post!)
+
+<p class="bio-footnote">* Plural, out of optimism about my traffic</p>
