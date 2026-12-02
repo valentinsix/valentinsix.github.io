@@ -89,12 +89,6 @@ body.fixed-top-nav {
     margin-bottom: 0.75rem;
     margin-top: 2.25rem;
   }
-
-  article em {
-    background-color: rgba(51, 51, 51, 0.14);
-    border-radius: 2px;
-    padding: 0.05em 0.2em;
-  }
 }
 
 p {
@@ -105,6 +99,10 @@ hr {
   border-top-color: var(--global-divider-color);
   margin-bottom: 2.5rem;
   margin-top: 2.5rem;
+}
+
+article em {
+  color: #2563c9;
 }
 
 article p a {
