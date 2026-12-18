@@ -5,7 +5,7 @@ permalink: /
 subtitle:
 profile:
   align: right
-  image: profile_pic.JPG
+  image: profile_pic_ny.jpg
   image_circular: true # crops the image to make it circular
   more_info:
 
