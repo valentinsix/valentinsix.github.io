@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/resources/";
           },
-        },{id: "post-scale-wavelets-and-the-curse-of-dimensionality",
+        },{id: "post-spectral-bias-and-memorization-in-diffusion-models",
+        
+          title: "Spectral Bias and Memorization in Diffusion Models",
+        
+        description: "Why diffusion models learn to generalize long before they memorize, and what &quot;coarse first&quot; really means.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/spectral/";
+          
+        },
+      },{id: "post-scale-wavelets-and-the-curse-of-dimensionality",
         
           title: "Scale, Wavelets, and the Curse of Dimensionality",
         
