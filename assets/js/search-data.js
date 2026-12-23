@@ -34,7 +34,7 @@ ninja.data = [{
         
           title: "Spectral Bias and Memorization in Diffusion Models",
         
-        description: "Why diffusion models learn to generalize long before they memorize, and what &quot;coarse first&quot; really means.",
+        description: "Notes on spectral bias, and what it tells us about generalization in diffusion models.",
         section: "Posts",
         handler: () => {
           
